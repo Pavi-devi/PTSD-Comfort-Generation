@@ -1,0 +1,14 @@
+# Ignore model files
+*.bin
+*.pt
+*.safetensors
+
+# Ignore checkpoints
+checkpoint-*/
+
+# Python cache
+__pycache__/
+*.pyc
+
+# Environment files
+.env

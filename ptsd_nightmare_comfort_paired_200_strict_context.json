@@ -1,0 +1,3233 @@
+[
+  {
+    "patient_id": "P001",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P002",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P003",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P004",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P005",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P006",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P007",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "Water is still around me.",
+      "The water level slowly stops rising.",
+      "The water gently lowers and clears.",
+      "I stand safely on dry ground."
+    ]
+  },
+  {
+    "patient_id": "P008",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am still underwater.",
+      "The water becomes calm and clear around me.",
+      "I am able to move upward slowly and steadily.",
+      "I reach the surface safely and breathe easily."
+    ]
+  },
+  {
+    "patient_id": "P009",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same crowded room where people staring at me.",
+      "I notice people glance at me briefly and then look away.",
+      "The silence feels neutral and not focused on me.",
+      "I remain there comfortably and feel at ease."
+    ]
+  },
+  {
+    "patient_id": "P010",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am still being chased in the same place.",
+      "My legs feel strong and begin moving steadily.",
+      "The person chasing me stays behind as I move farther away.",
+      "I reach a safe place and know I am protected."
+    ]
+  },
+  {
+  "patient_id": "P011",
+  "scene_type": "freeze",
+  "nightmare": [
+    "I am standing in a dim hallway and suddenly realize I cannot move.",
+    "I open my mouth to scream for help, but no sound comes out.",
+    "My chest feels tight and heavy, like something is pressing down on me.",
+    "I feel trapped inside myself, completely helpless."
+  ],
+  "comfort_rewrite": [
+    "I am standing in the same hallway, and I notice my body gently beginning to move again.",
+    "I take a slow breath and hear my own voice as I calmly call for help.",
+    "The tightness in my chest slowly fades as my breathing becomes deep and steady.",
+    "I feel myself regaining control, and I know I am safe and supported."
+  ]
+}
+,
+  {
+  "patient_id": "P012",
+  "scene_type": "confined",
+  "nightmare": [
+    "I am squeezed inside a dark, narrow space, and the walls feel close to my body.",
+    "I try to turn around, but there is no room and my shoulders get stuck.",
+    "My breathing becomes shallow, and the air feels heavy in my chest.",
+    "Fear rises as I realize I might not be able to get out."
+  ],
+  "comfort_rewrite": [
+    "I am in the same narrow space, and I notice the walls gently moving back.",
+    "I feel my body slowly turn as the space opens enough for me to move.",
+    "Fresh, cool air fills my lungs, and my breathing becomes calm and easy.",
+    "A clear path opens in front of me, and I step out safely into open space."
+  ]
+}
+,
+  {
+  "patient_id": "P013",
+  "scene_type": "general",
+  "nightmare": [
+    "I am walking alone at night on an empty street, and I do not recognize where I am.",
+    "The buildings and roads look strange and unfamiliar, making me feel disoriented.",
+    "I look around for someone to help me, but there is no one in sight.",
+    "A deep sense of loneliness and fear settles in as I realize I am completely alone."
+  ],
+  "comfort_rewrite": [
+    "I am on the same street, and I notice a soft light gently glowing around me.",
+    "The buildings and roads become clearer and start to feel familiar again.",
+    "I see a kind, calm figure in the distance who is ready to help me.",
+    "A warm feeling of connection replaces my fear, and I know I am no longer alone."
+  ]
+}
+,
+ {
+  "patient_id": "P014",
+  "scene_type": "exam",
+  "nightmare": [
+    "I am sitting in a silent exam hall, staring at my paper as time ticks loudly.",
+    "The questions on the page suddenly shift and rearrange, making no sense.",
+    "The words blur and disappear from the page when I try to read them.",
+    "Panic rises inside me as I feel completely helpless and unprepared."
+  ],
+  "comfort_rewrite": [
+    "I am sitting in the same exam hall, and I notice my breathing becoming slow and steady.",
+    "The questions settle into place and remain clear and understandable.",
+    "The words stay visible, and I begin answering one question at a time with focus.",
+    "A sense of confidence replaces my panic, and I know I am calm and capable."
+  ]
+}
+,
+ {
+  "patient_id": "P015",
+  "scene_type": "driving",
+  "nightmare": [
+    "I am driving on a dark road, and my hands grip the steering wheel tightly.",
+    "I press the brakes, but the car does not slow down or respond.",
+    "The road rushes toward me too fast, and everything feels out of control.",
+    "Panic takes over as I realize I am about to crash and cannot stop."
+  ],
+  "comfort_rewrite": [
+    "I am driving on the same road, and I feel my grip on the steering wheel relax.",
+    "I gently press the brakes, and the car responds smoothly and slows down.",
+    "The road becomes calm and steady, and my speed feels safe and controlled.",
+    "Relief fills my body as I realize I am fully in control and safe."
+  ]
+}
+,
+  {
+  "patient_id": "P016",
+  "scene_type": "general",
+  "nightmare": [
+    "I am sitting alone in a quiet place, waiting desperately for someone to help me.",
+    "I look around again and again, but no one comes and no one answers.",
+    "Time feels painfully slow, and every second stretches out endlessly.",
+    "A heavy feeling of abandonment sinks in, and I feel forgotten and alone."
+  ],
+  "comfort_rewrite": [
+    "I am in the same place, and I notice a gentle warmth surrounding me.",
+    "I see a kind person approaching, and I know help is finally here.",
+    "Time begins to feel normal again as relief washes over me.",
+    "I feel cared for and supported, and I know I am no longer abandoned."
+  ]
+}
+,
+  {
+  "patient_id": "P017",
+  "scene_type": "confined",
+  "nightmare": [
+    "I am back in the same small, closed room, and my stomach tightens as I recognize it.",
+    "A strong sense of dread fills me because I know something bad is about to happen.",
+    "I rush to the door and try to leave, but it will not open no matter how hard I push.",
+    "Panic rises as I realize I am trapped and cannot escape."
+  ],
+  "comfort_rewrite": [
+    "I am in the same small room, and I notice my body beginning to relax.",
+    "The heavy feeling of dread fades as I remind myself that I am safe right now.",
+    "The door gently unlocks, and I feel it open easily when I push it.",
+    "Relief fills me as I step out into open space, knowing I am free and safe."
+  ]
+}
+,
+  {
+  "patient_id": "P018",
+  "scene_type": "general",
+  "nightmare": [
+    "I feel a strong sense that someone is watching me, and my body tenses with fear.",
+    "I look around quickly, but I cannot see anyone, and the uncertainty makes my heart race.",
+    "I try to hide behind nearby objects, hoping no one will notice me.",
+    "A deep feeling of exposure and vulnerability washes over me as I realize I am not truly hidden."
+  ],
+  "comfort_rewrite": [
+    "I am in the same place, and I notice my shoulders slowly relaxing.",
+    "I look around again and see that the space is calm and empty, with no one there.",
+    "I step into a gentle, protective light that makes me feel safely hidden.",
+    "A warm sense of security surrounds me, and I know I am protected and no longer exposed."
+  ]
+}
+,
+  {
+  "patient_id": "P019",
+  "scene_type": "driving",
+  "nightmare": [
+    "I am sitting in my car on an empty road, and the engine suddenly stops.",
+    "I turn the key again and again, but the car will not start.",
+    "My phone shows no signal, and I realize I cannot call anyone for help.",
+    "Panic rises as I feel stranded, helpless, and completely alone."
+  ],
+  "comfort_rewrite": [
+    "I am sitting in my car on the same empty road, and I notice my breathing slow down.",
+    "I turn the key gently, and the engine starts smoothly again.",
+    "My phone lights up with a signal, and I see a message offering help.",
+    "Relief fills my body as I know I am no longer stranded and I am safe."
+  ]
+}
+,
+  {
+  "patient_id": "P020",
+  "scene_type": "home_invasion",
+  "nightmare": [
+    "I hear my front door being kicked open, and my heart starts pounding.",
+    "Heavy footsteps move through the house as someone searches for me.",
+    "I hide under the bed, holding my breath as the footsteps come closer.",
+    "Terror overwhelms me as I feel someone grab me and threaten my life."
+  ],
+  "comfort_rewrite": [
+    "I hear my front door being kicked open, but the intruder is stopped by the security alarm.",
+    "The heavy footsteps fade as police sirens grow louder outside.",
+    "I crawl out from under the bed as officers enter the room.",
+    "Relief floods me as I realize I am safe and the threat is gone."
+  ]
+}
+
+,
+  {
+  "patient_id": "P021",
+  "scene_type": "falling",
+  "nightmare": [
+    "I am walking on a narrow high path, and my stomach drops as I look down.",
+    "The ground beneath my feet starts to shake and feel unstable.",
+    "I stumble and lose my balance, reaching out but grabbing nothing.",
+    "Terror floods me as I keep falling and cannot stop myself."
+  ],
+  "comfort_rewrite": [
+    "I am walking on the same narrow high path, and I notice my feet firmly on the ground.",
+    "The shaking stops, and the ground beneath me feels solid and stable.",
+    "A strong railing forms beside me, and I regain my balance easily.",
+    "Relief fills me as I move forward safely and feel calm and protected."
+  ]
+}
+,
+  {
+  "patient_id": "P022",
+  "scene_type": "falling",
+  "nightmare": [
+    "I am standing near a high edge, and my heart pounds as I look down.",
+    "Something suddenly shifts under my feet, and I feel the ground give way.",
+    "I see nothing below me, and a wave of fear rushes through my body.",
+    "I drop suddenly, and terror takes over as I lose all control."
+  ],
+  "comfort_rewrite": [
+    "I am standing near the same high edge, and I notice my feet firmly planted.",
+    "The ground beneath me becomes solid and steady, no longer shifting.",
+    "A wide, stable path appears in front of me, and I feel supported.",
+    "Relief fills me as I move forward safely and feel calm and protected."
+  ]
+}
+,
+  {
+  "patient_id": "P023",
+  "scene_type": "hallway",
+  "nightmare": [
+    "I am running through a long hallway, and my breath comes out fast and shaky.",
+    "The hallway stretches farther and farther ahead, and I cannot see the end.",
+    "My legs feel painfully heavy, like they are stuck in slow motion.",
+    "Panic rises as I realize I cannot escape no matter how hard I try."
+  ],
+  "comfort_rewrite": [
+    "I am running through the same long hallway, and I notice my breathing becoming slow and steady.",
+    "The hallway gently shortens, and I can now see the end clearly.",
+    "Warm strength flows into my legs, and they begin to move easily again.",
+    "Relief fills me as I reach the exit and know I am safe and free."
+  ]
+}
+,
+  {
+  "patient_id": "P024",
+  "scene_type": "disaster",
+  "nightmare": [
+    "I am standing in rising water as dark smoke fills the air around me.",
+    "I grab my family’s hands and start running, but the path keeps getting blocked.",
+    "The water rises faster, and I feel someone’s hand slipping out of mine.",
+    "Terror takes over as I realize I might lose someone I love."
+  ],
+  "comfort_rewrite": [
+    "I am standing in the same rising water, and I notice a calm light guiding us forward.",
+    "I hold my family’s hands tightly as a clear, open path appears in front of us.",
+    "The water slowly stops rising, and I feel everyone’s hands firmly in mine.",
+    "Relief fills me as I see my loved ones safe beside me and know we are protected."
+  ]
+}
+,
+ {
+  "patient_id": "P025",
+  "scene_type": "elevator",
+  "nightmare": [
+    "I am standing inside an elevator, and it suddenly jerks and comes to a stop.",
+    "The elevator is stuck between floors, and the lights flicker above me.",
+    "I press the door button, but the doors will not open no matter how hard I try.",
+    "Panic rises as I feel trapped with no way out."
+  ],
+  "comfort_rewrite": [
+    "I am standing inside the same elevator, and I notice my breathing becoming slow and steady.",
+    "The elevator gently starts moving again, and the lights remain steady and bright.",
+    "The doors respond when I press the button, and I see them slowly begin to open.",
+    "Relief fills me as I step out safely and know I am no longer trapped."
+  ]
+}
+,
+ {
+  "patient_id": "P026",
+  "scene_type": "stalking",
+  "nightmare": [
+    "I sense someone walking behind me on a quiet street, and my body goes rigid.",
+    "I pull out my phone to call for help, but the screen stays dead in my hand.",
+    "I run to a nearby door and try to open it, but it is locked and will not move.",
+    "Terror freezes me in place as I realize I cannot get away."
+  ],
+  "comfort_rewrite": [
+    "I sense the same quiet street behind me, and I notice my body loosening slightly.",
+    "I pull out my phone again, and the screen lights up as a call connects.",
+    "I run to the same door, and it opens easily when I push it.",
+    "Relief washes over me as I step inside and know I am safe."
+  ]
+}
+,
+  {
+  "patient_id": "P027",
+  "scene_type": "water_disaster",
+  "nightmare": [
+    "The boat flips over suddenly, throwing me into the dark water.",
+    "I hear people screaming around me as waves crash over my head.",
+    "Strong water pulls me underwater, and I struggle to reach the surface.",
+    "My hands slip off a floating piece of debris, and I feel myself sinking."
+  ],
+  "comfort_rewrite": [
+    "The boat flips over suddenly, and I find myself holding onto a solid floating raft.",
+    "The screaming fades into the distance as I realize help is nearby.",
+    "The water lifts me gently upward, and I reach the surface safely.",
+    "My hands grip the raft firmly, and I know I am no longer sinking."
+  ]
+}
+,
+  {
+  "patient_id": "P028",
+  "scene_type": "water",
+  "nightmare": [
+    "I am underwater, and everything around me looks dark and blurry.",
+    "I try to reach the surface, but the water keeps pushing me back down.",
+    "My arms feel weak and heavy, and I cannot move them properly.",
+    "Terror takes over as I realize I am sinking and cannot save myself."
+  ],
+  "comfort_rewrite": [
+    "I am underwater, and I notice a solid object floating just above me.",
+    "I move upward easily as the water gently lifts me toward the surface.",
+    "My arms feel strong again, and I can move them freely to swim.",
+    "Relief fills me as I reach safety and know I am no longer helpless."
+  ]
+}
+,
+  {
+  "patient_id": "P029",
+  "scene_type": "social",
+  "nightmare": [
+    "I walk into a crowded room, and all conversation suddenly stops.",
+    "Everyone turns their heads and stares directly at me.",
+    "The room goes completely silent, and no one says a word.",
+    "A wave of shame hits me as I feel exposed and judged."
+  ],
+  "comfort_rewrite": [
+    "I walk into the same crowded room, and a few people smile and say my dress looks good.",
+    "Everyone turns back to their own conversations in a relaxed way.",
+    "The normal noise of the room returns, and people start talking naturally again.",
+    "A warm sense of confidence replaces my shame as I feel accepted and safe."
+  ]
+}
+,
+  {
+  "patient_id": "P030",
+  "scene_type": "chase",
+  "nightmare": [
+    "I am being chased down a dark street, and my heart starts pounding.",
+    "I look back, but I cannot see who is following me.",
+    "My legs feel weak and heavy, and they will not work properly.",
+    "A deep sense of terror hits me as I feel hunted and not safe."
+  ],
+  "comfort_rewrite": [
+    "I am being chased down the same dark street, and I notice a police car slowing beside me.",
+    "I look back and see the person behind me stop and turn away.",
+    "My legs feel strong again, and I can move easily and steadily.",
+    "Relief fills me as I realize I am protected and no longer being hunted."
+  ]
+}
+,
+  {
+  "patient_id": "P031",
+  "scene_type": "fire",
+  "nightmare": [
+    "I smell thick smoke filling my house, and my eyes start to burn.",
+    "Heat presses against my skin as I move through the hallway calling my family’s names.",
+    "I cannot find anyone, and the walls feel too hot to touch.",
+    "Terror floods me as I feel trapped and fear I will lose them."
+  ],
+  "comfort_rewrite": [
+    "I smell the same smoke in my house, and I see my family standing safely nearby.",
+    "The heat fades as we move together toward a clear exit.",
+    "The walls feel cool again, and I know everyone is with me.",
+    "Relief fills me as we step outside safely and I know no one is lost."
+  ]
+}
+,
+  {
+  "patient_id": "P032",
+  "scene_type": "air_accident",
+  "nightmare": [
+    "I see flames spreading inside the airplane cabin, and people start screaming.",
+    "Thick smoke fills the space, and I watch people collapse because they cannot escape.",
+    "The heat grows unbearable, and I see bodies lying still around me.",
+    "Terror overwhelms me as I realize many people are dying and I cannot get out."
+  ],
+  "comfort_rewrite": [
+    "I see flames spreading inside the airplane cabin, and crew members rush in with fire extinguishers.",
+    "The smoke clears as the fire is put out, and I see people standing up and moving again.",
+    "I am guided to an emergency exit and secured with a parachute.",
+    "Relief floods me as I jump safely away from the plane and realize I have survived."
+  ]
+}
+,
+  {
+  "patient_id": "P033",
+  "scene_type": "explosion",
+  "nightmare": [
+    "A massive explosion hits our convoy, and I see my friends thrown out of the vehicle.",
+    "The vehicle shakes violently, and I watch my teammates lying still on the road.",
+    "My ears ring as dust and debris cover everything, and I call their names with no answer.",
+    "Terror and grief crush me as I realize my military friends are dead because of the blast."
+  ],
+  "comfort_rewrite": [
+    "A massive explosion hits our convoy, and I see my friends being shielded inside the vehicle.",
+    "The vehicle steadies, and I watch my teammates sitting up and checking on each other.",
+    "The dust clears, and I hear their voices responding as they call my name back.",
+    "Relief and gratitude flood me as I realize my friends are alive and we have survived together."
+  ]
+}
+,
+  {
+  "patient_id": "P034",
+  "scene_type": "workplace_accident",
+  "nightmare": [
+    "I hear a loud machine grinding beside me, and the sound suddenly gets out of control.",
+    "I slip on the factory floor and fall toward the moving machinery.",
+    "My coworkers start screaming as I see my arm dangerously close to the machine.",
+    "Terror hits me as I think I am about to lose my limb."
+  ],
+  "comfort_rewrite": [
+    "I hear the same loud machine grinding beside me, and it shuts down immediately.",
+    "I slip on the factory floor, but a safety railing stops me from falling forward.",
+    "My coworkers rush toward me, and I see them pulling me away from the machine.",
+    "Relief floods me as I realize my arm is unharmed and I am safe."
+  ]
+}
+,
+  {
+  "patient_id": "P035",
+  "scene_type": "train_accident",
+  "nightmare": [
+    "The train crashes off the tracks, and the carriage twists violently around me.",
+    "I see people bleeding and lying still on the floor in front of me.",
+    "Smoke fills the carriage, and I think to myself, I am going to die here.",
+    "Terror and grief crush me as I realize people are dying and I cannot escape."
+  ],
+  "comfort_rewrite": [
+    "The train crashes off the tracks, but the carriage stays upright and stable.",
+    "I see rescue workers rushing in and lifting injured people onto stretchers.",
+    "The smoke clears as emergency doors are forced open and a clear path appears.",
+    "Relief and hope flood me as I walk out alive and realize I have survived."
+  ]
+}
+,
+  {
+  "patient_id": "P036",
+  "scene_type": "transport_accident",
+  "nightmare": [
+    "The bus suddenly swerves sharply, and I feel my body lifted from the seat.",
+    "The bus flips onto its side, and people are thrown violently around me.",
+    "Glass shatters everywhere as I see passengers falling out through broken windows.",
+    "Terror overwhelms me as I think I am going to die in this crash."
+  ],
+  "comfort_rewrite": [
+    "The bus suddenly swerves sharply, but the driver regains control and slows down.",
+    "The bus tilts but stays upright, and everyone remains inside their seats.",
+    "The windows stay intact, and I see passengers holding on safely.",
+    "Relief floods me as the bus stops safely and I realize I have survived."
+  ]
+}
+,
+  {
+  "patient_id": "P037",
+  "scene_type": "landslide",
+  "nightmare": [
+    "The ground starts shaking violently, and my house trembles around me.",
+    "Cracks spread across the walls as I hear people screaming and dying outside.",
+    "Mud bursts through the windows, and I see my family injured and trapped.",
+    "Terror and grief crush me as I realize people are dying and I am losing my family."
+  ],
+  "comfort_rewrite": [
+    "The ground starts shaking violently, but my house stays standing and strong.",
+    "The cracks stop spreading as rescue sirens grow louder and people are being saved outside.",
+    "The mud is pushed back as rescue teams pull my injured family members to safety.",
+    "Relief floods me as I see my family alive and receiving help and know we have survived."
+  ]
+}
+,
+  {
+  "patient_id": "P038",
+  "scene_type": "crowd_disaster",
+  "nightmare": [
+    "The crowd starts pushing from all sides, and I cannot control my movement.",
+    "I lose my balance and fall hard to the ground.",
+    "People step on me as they rush forward, and I cannot get up.",
+    "Terror overwhelms me as I hear people screaming and think I am going to die."
+  ],
+  "comfort_rewrite": [
+    "The crowd starts pushing from all sides, but security guards create a path around me.",
+    "I lose my balance, but someone grabs my arm and pulls me back up.",
+    "People move away as the crowd flow slows down and gives me space.",
+    "Relief floods me as the screaming fades and I realize I am safe."
+  ]
+}
+,
+  {
+  "patient_id": "P039",
+  "scene_type": "medical_trauma",
+  "nightmare": [
+    "I am lying in a COVID ICU bed as machines beep loudly around me.",
+    "I try to move or speak, but my body will not respond at all.",
+    "Doctors in protective suits talk over me as if I am not there.",
+    "Terror overwhelms me as I think I am going to die alone."
+  ],
+  "comfort_rewrite": [
+    "I am lying in the same COVID ICU bed as the machines beep steadily.",
+    "I try to move or speak, and I feel my fingers starting to respond.",
+    "The doctors come closer and speak gently to me, telling me I am improving.",
+    "Relief floods me as I realize I am not alone and I am going to survive."
+  ]
+}
+,
+  {
+  "patient_id": "P040",
+  "scene_type": "water_disaster",
+  "nightmare": [
+    "Water starts flooding the deck, and my feet are suddenly soaked.",
+    "The ship tilts sharply to one side, and people lose their balance and fall.",
+    "I see people jumping into the sea as waves crash over the railing.",
+    "Terror and grief crush me as I watch someone I love fall overboard."
+  ],
+  "comfort_rewrite": [
+    "Water starts flooding the deck, but crew members rush in and block the leak.",
+    "The ship tilts sharply, then slowly levels out and becomes stable again.",
+    "Rescue boats arrive, and I see people being lifted safely from the water.",
+    "Relief floods me as I see my loved one rescued and know we have survived."
+  ]
+}
+,
+  {
+    "patient_id": "P041",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P042",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P043",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P044",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P045",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P046",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P047",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P048",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P049",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P050",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P051",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P052",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P053",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P054",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P055",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P056",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P057",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P058",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P059",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P060",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P061",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P062",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P063",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P064",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P065",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P066",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P067",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P068",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P069",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P070",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P071",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P072",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P073",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P074",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P075",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P076",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P077",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P078",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P079",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P080",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P081",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P082",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P083",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P084",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P085",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P086",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P087",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P088",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P089",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P090",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P091",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P092",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P093",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P094",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P095",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P096",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P097",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P098",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P099",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P100",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P101",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P102",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P103",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P104",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P105",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P106",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P107",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P108",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P109",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P110",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P111",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P112",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P113",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P114",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P115",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P116",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P117",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P118",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P119",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P120",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P121",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P122",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P123",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P124",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P125",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P126",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P127",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P128",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P129",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P130",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P131",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P132",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P133",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P134",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P135",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P136",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P137",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P138",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P139",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P140",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P141",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P142",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P143",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P144",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P145",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P146",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P147",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P148",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P149",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P150",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P151",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P152",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P153",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P154",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P155",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P156",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P157",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P158",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P159",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P160",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P161",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P162",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P163",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P164",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P165",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P166",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P167",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P168",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P169",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P170",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P171",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P172",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P173",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P174",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P175",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P176",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P177",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P178",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P179",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P180",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P181",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am on a high path.",
+      "The ground feels unstable.",
+      "I lose my balance.",
+      "I keep falling."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P182",
+    "scene_type": "falling",
+    "nightmare": [
+      "I am near an edge.",
+      "Something shifts under my feet.",
+      "There is nothing below.",
+      "I drop suddenly."
+    ],
+    "comfort_rewrite": [
+      "I am near the same edge.",
+      "A sturdy railing forms beside me and the ground feels firm.",
+      "A wide stable path appears in front of me.",
+      "I move forward safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P183",
+    "scene_type": "hallway",
+    "nightmare": [
+      "I run through a hallway.",
+      "It keeps getting longer.",
+      "My legs feel heavy.",
+      "I cannot escape."
+    ],
+    "comfort_rewrite": [
+      "I am in the same hallway.",
+      "Soft lights turn on along the walls.",
+      "A clear exit appears ahead and the corridor feels shorter.",
+      "I walk out safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P184",
+    "scene_type": "chase",
+    "nightmare": [
+      "I hear footsteps behind me.",
+      "I try to move faster.",
+      "My body slows down.",
+      "Fear rises."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P185",
+    "scene_type": "elevator",
+    "nightmare": [
+      "I am in an elevator.",
+      "It stops between floors.",
+      "The doors will not open.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same elevator.",
+      "The lights stay steady and bright.",
+      "The elevator moves smoothly to a safe floor and stops gently.",
+      "The doors open fully and I step out safely."
+    ]
+  },
+  {
+    "patient_id": "P186",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am in a small room.",
+      "The walls feel close.",
+      "The air feels heavy.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P187",
+    "scene_type": "water",
+    "nightmare": [
+      "Water starts rising around me.",
+      "I try to move.",
+      "My body freezes.",
+      "I cannot get out."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P188",
+    "scene_type": "water",
+    "nightmare": [
+      "I am underwater.",
+      "I try to reach the surface.",
+      "I cannot move properly.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same water scene.",
+      "The water level lowers slowly and becomes calm.",
+      "A dry platform appears beside me.",
+      "I step onto it safely and feel steady."
+    ]
+  },
+  {
+    "patient_id": "P189",
+    "scene_type": "social",
+    "nightmare": [
+      "I walk into a crowded room.",
+      "Everyone looks at me.",
+      "No one speaks.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same room with people.",
+      "The noise softens and the atmosphere becomes calm.",
+      "Everyone turns back to their own conversations.",
+      "I feel comfortable and safe where I am."
+    ]
+  },
+  {
+    "patient_id": "P190",
+    "scene_type": "chase",
+    "nightmare": [
+      "I am being chased.",
+      "I do not see who.",
+      "My legs will not work.",
+      "I feel hunted."
+    ],
+    "comfort_rewrite": [
+      "I am on the same street.",
+      "Warm streetlights turn on and the area becomes clear.",
+      "The footsteps fade into silence behind me.",
+      "I keep walking safely and feel calm."
+    ]
+  },
+  {
+    "patient_id": "P191",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I try to scream.",
+      "No sound comes out.",
+      "My chest tightens.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P192",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am stuck in a narrow space.",
+      "I cannot turn around.",
+      "Breathing is hard.",
+      "Fear builds."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P193",
+    "scene_type": "general",
+    "nightmare": [
+      "I am lost at night.",
+      "Nothing looks familiar.",
+      "I cannot find help.",
+      "I feel alone."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P194",
+    "scene_type": "exam",
+    "nightmare": [
+      "I am taking an exam.",
+      "The questions change.",
+      "Words disappear.",
+      "I feel helpless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same exam room.",
+      "The questions stay clear and do not change.",
+      "I answer one step at a time, steadily.",
+      "I feel calm and capable."
+    ]
+  },
+  {
+    "patient_id": "P195",
+    "scene_type": "driving",
+    "nightmare": [
+      "I am driving.",
+      "The vehicle will not respond.",
+      "Everything happens fast.",
+      "I lose control."
+    ],
+    "comfort_rewrite": [
+      "I am driving on the same road.",
+      "The steering and brakes respond smoothly.",
+      "The road ahead is clear and steady.",
+      "I stay calm and in control."
+    ]
+  },
+  {
+    "patient_id": "P196",
+    "scene_type": "general",
+    "nightmare": [
+      "I wait for help.",
+      "No one comes.",
+      "Time moves slowly.",
+      "I feel abandoned."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P197",
+    "scene_type": "confined",
+    "nightmare": [
+      "I am back in the same place.",
+      "I know something bad will happen.",
+      "I cannot leave.",
+      "I feel trapped."
+    ],
+    "comfort_rewrite": [
+      "I am in the same enclosed space.",
+      "A clear door unlocks easily in front of me.",
+      "Fresh air and light come in as it opens.",
+      "I step into open space safely."
+    ]
+  },
+  {
+    "patient_id": "P198",
+    "scene_type": "general",
+    "nightmare": [
+      "I feel watched.",
+      "I cannot see anyone.",
+      "I try to hide.",
+      "I feel exposed."
+    ],
+    "comfort_rewrite": [
+      "I am in the same place.",
+      "The surroundings brighten and feel calm.",
+      "A clear safe path appears ahead.",
+      "I move forward safely."
+    ]
+  },
+  {
+    "patient_id": "P199",
+    "scene_type": "freeze",
+    "nightmare": [
+      "Everything slows down.",
+      "My thoughts feel cloudy.",
+      "I cannot react.",
+      "I panic."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  },
+  {
+    "patient_id": "P200",
+    "scene_type": "freeze",
+    "nightmare": [
+      "I am alone during an emergency.",
+      "I do not know what to do.",
+      "My body freezes.",
+      "I feel powerless."
+    ],
+    "comfort_rewrite": [
+      "I am in the same moment.",
+      "My body relaxes and I can breathe steadily.",
+      "Movement returns to my arms and legs.",
+      "I feel calm, protected, and in control."
+    ]
+  }
+]
